@@ -1,8 +1,6 @@
 # Desigualdades no pré-natal em Alagoas em 2025
 
-Projeto AB2 de **Introdução à Ciência de Dados**, curso de Inteligência Artificial, Instituto de Computação da UFAL. Docente Profª Cristina Tenório.
-
-O estudo investiga como a frequência de menos de sete consultas de pré-natal varia entre grupos maternos e municípios de Alagoas. Também avalia um modelo de risco e o resultado de usar suas probabilidades para emitir alertas.
+Projeto acadêmico em equipe, desenvolvido como AB2 da disciplina **Introdução à Ciência de Dados**, no curso de Inteligência Artificial do Instituto de Computação da UFAL (docente: Profª Cristina Tenório). A análise usa dados do SINASC e informações municipais para investigar diferenças na frequência de menos de sete consultas de pré-natal em Alagoas. O projeto também avalia um modelo de risco e o uso de suas probabilidades para emitir alertas.
 
 | Material | Acesso |
 | --- | --- |
